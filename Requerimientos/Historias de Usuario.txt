@@ -1,0 +1,5 @@
+--uvicorn http://127.0.0.1:8000/calcular?expresion=1%2B2
+
+para consultar el servidor es 
+myenv\Scripts\activate.bat
+uvicorn main:app
